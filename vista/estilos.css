@@ -1,0 +1,143 @@
+body { 
+    
+    font-family: sans-serif; 
+    padding:12px; 
+    background-color: #48e;
+    position: relative;
+
+}
+
+.contenedor{
+    width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+label { 
+    
+    display:block; 
+    margin:8px 4px; 
+    font-size: 20px;
+
+}
+
+
+input, select, button { 
+    
+    padding:8px; 
+    font-size:20px; 
+    width:100%; 
+    box-sizing:border-box; 
+    margin-bottom:8px; 
+    
+
+}
+
+button:hover{
+    outline: 2px solid #fff;
+    cursor: pointer;
+}
+
+
+.row { 
+    
+    display:flex; 
+    gap:8px; 
+
+}
+
+
+.row > * { 
+    
+    flex:1;
+
+}
+
+
+#convert{
+    background-color: #ff0;
+    margin-top: 20px;
+}
+
+
+#result{
+    font-weight:bold;
+    font-size: 24px;
+    margin-top: 60px; 
+    
+}
+
+
+#ver_registros{
+
+
+width: 200px;
+height: 100px;
+position: absolute;
+top: 10px;
+right: 10px;;
+background-color: orange;
+font-weight: 700;
+font-size: 25px;
+
+}
+
+
+/*Estilos registros.html*/
+
+#tabla_conversiones{
+    position: absolute;
+    left: 350px;
+    top: 50px;
+    width: 1100px;
+    font-size: 24px;
+
+    
+}
+
+th, td{
+    border: 2px solid black;
+    padding: 20px;
+    background-color: yellow;
+    height: 50px;
+
+}
+
+
+#tabla_conversiones tbody tr:hover td{
+
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+#tabla_conversiones tbody tr.selected td{
+
+    background-color: lightblue;
+    
+}
+
+
+.botón_registro{
+    width: 150px;
+    height: 80px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #f00;
+    color: #fff;
+    font-size: 22px;
+    
+}
+
+
+#vaciar{
+    top: 200px;
+    width: 200px;
+}
+
+#eliminar_fila{
+    
+    top: 400px;
+}
+

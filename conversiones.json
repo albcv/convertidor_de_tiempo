@@ -1,0 +1,114 @@
+[
+  {
+    "input": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "output": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "secondsPerUnit": {
+      "from": 1,
+      "to": 1
+    },
+    "time": "26-09-2025 17:20:08",
+    "id": 1
+  },
+  {
+    "input": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "output": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "secondsPerUnit": {
+      "from": 1,
+      "to": 1
+    },
+    "time": "06-10-2025 08:53:21",
+    "id": 2
+  },
+  {
+    "input": {
+      "value": 3600,
+      "unit": "días"
+    },
+    "output": {
+      "value": 311040000,
+      "unit": "segundos"
+    },
+    "secondsPerUnit": {
+      "from": 86400,
+      "to": 1
+    },
+    "time": "06-10-2025 08:53:26",
+    "id": 3
+  },
+  {
+    "input": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "output": {
+      "value": 60,
+      "unit": "minutos"
+    },
+    "secondsPerUnit": {
+      "from": 1,
+      "to": 60
+    },
+    "time": "06-10-2025 09:55:04",
+    "id": 4
+  },
+  {
+    "input": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "output": {
+      "value": 60,
+      "unit": "minutos"
+    },
+    "secondsPerUnit": {
+      "from": 1,
+      "to": 60
+    },
+    "time": "06-10-2025 09:55:04",
+    "id": 5
+  },
+  {
+    "input": {
+      "value": 3600,
+      "unit": "minutos"
+    },
+    "output": {
+      "value": 2.5,
+      "unit": "días"
+    },
+    "secondsPerUnit": {
+      "from": 60,
+      "to": 86400
+    },
+    "time": "03-04-2026 14:30:33",
+    "id": 6
+  },
+  {
+    "input": {
+      "value": 3600,
+      "unit": "segundos"
+    },
+    "output": {
+      "value": 60,
+      "unit": "minutos"
+    },
+    "secondsPerUnit": {
+      "from": 1,
+      "to": 60
+    },
+    "time": "03-04-2026 14:31:08",
+    "id": 7
+  }
+]

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Convertidor de tiempo</title>
+  <link rel="stylesheet" href="estilos.css" type="text/css">
+  <script src="JS/convertidor.js"></script>
+
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <h1 class="título">Convertidor (segundos ⇄ minutos/horas/días/meses/años)</h1>
+
+    <label>Valor</label>
+    <input id="value" type="number" value="3600" step="any" />
+
+    <div class="row">
+      <div>
+        <label>De</label>
+        <select id="from">
+          <option value="segundos">segundos</option>
+          <option value="minutos">minutos</option>
+          <option value="horas">horas</option>
+          <option value="días">días</option>
+          <option value="meses">meses</option>
+          <option value="años">años</option>
+        </select>
+      </div>
+      <div>
+        <label>A</label>
+        <select id="to">
+          <option value="segundos">segundos</option>
+          <option value="minutos">minutos</option>
+          <option value="horas">horas</option>
+          <option value="días">días</option>
+          <option value="meses">meses</option>
+          <option value="años">años</option>
+        </select>
+      </div>
+    </div>
+
+    <button id="convert" class="botón">Convertir</button>
+    <p id="result"></p>
+
+  </div>
+
+  <button id="ver_registros" class="botón">Ver registros</button>
+
+</body>
+</html>
